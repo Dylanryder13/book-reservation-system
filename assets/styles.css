@@ -1,0 +1,42 @@
+:root {
+  --bg: #0b0f14;
+  --card: #121820;
+  --text: #e4ecf3;
+  --muted: #9fb1c3;
+  --accent: #4aa3ff;
+  --accent-2: #2ecc71;
+  --danger: #ff6b6b;
+  --border: #203040;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); }
+a { color: var(--accent); text-decoration: none; }
+.container { max-width: 980px; margin: 0 auto; padding: 16px; }
+
+.site-header { background: #0e141b; border-bottom: 1px solid var(--border); }
+.site-header h1 { margin: 0; font-size: 20px; }
+.site-header nav { display: flex; gap: 12px; align-items: center; }
+.site-header .btn, .btn { background: var(--accent); color: #000; padding: 8px 12px; border-radius: 10px; font-weight: 600; }
+.btn-link { color: var(--muted); }
+.welcome { color: var(--muted); margin-left: auto; margin-right: 12px; }
+
+.site-footer { border-top: 1px solid var(--border); background: #0e141b; color: var(--muted); }
+
+.card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin: 16px 0; box-shadow: 0 4px 10px rgba(0,0,0,.2); }
+.form-row { display: grid; gap: 12px; grid-template-columns: 1fr 1fr; }
+.form-row > div { display: flex; flex-direction: column; }
+label { color: var(--muted); font-size: 14px; margin-bottom: 6px; }
+input[type=text], input[type=password], select { background: #0d141b; color: var(--text); border: 1px solid var(--border); border-radius: 10px; padding: 10px; }
+button { background: var(--accent); color: #000; border: none; padding: 10px 14px; border-radius: 10px; font-weight: 700; cursor: pointer; }
+button.secondary { background: #243244; color: var(--text); }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 10px; border-bottom: 1px solid var(--border); }
+th { text-align: left; color: var(--muted); }
+.flash { background: #0f1a24; border: 1px solid var(--border); padding: 12px; border-radius: 8px; margin: 12px 0; }
+.pagination { display: flex; gap: 8px; align-items: center; }
+.pagination a, .pagination span { padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; }
+.pagination .active { background: var(--accent-2); color: #000; border-color: var(--accent-2); }
+.status { padding: 4px 8px; border-radius: 8px; }
+.status.ok { background: #11331f; color: #78e39f; }
+.status.busy { background: #33111a; color: #ff9a9a; }
